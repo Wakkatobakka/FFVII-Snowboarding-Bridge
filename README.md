@@ -1,37 +1,20 @@
-
 # FFVII Snowboarding Bridge
 
 ![FFVII Snowboarding Bridge](Snowboarding_Bridge.jpg)
 
 Play the preserved **Final Fantasy VII Snowboarding** mobile game on modern Android with 3D gameplay, music, and touchscreen controls.
 
-## Play with Omni Player
+**[Download v0.1.7 for Android](https://github.com/Wakkatobakka/FFVII-Snowboarding-Bridge/releases/download/v0.1.7/FFVII_Snowboarding_Bridge_v0.1.7.apk)** · [Release notes](https://github.com/Wakkatobakka/FFVII-Snowboarding-Bridge/releases/tag/v0.1.7)
 
-For a streamlined way to play **Final Fantasy VII Snowboarding**, I recommend **Omni Player**.
+## Install and play
 
-Omni includes this game's compatibility bridge and can import the complete English offline game archive directly, without the standalone Windows Payload Builder. Keep the JAR, JAM descriptor, and scratchpad together as described in the guide below.
+1. Install the APK above. You can install it over an existing copy.
+2. Open the app and tap **Import Game Data**.
+3. Select your English offline Snowboarding ZIP or `.7z` containing the JAR and matching scratchpad (`.sp`). The app prepares the files on your device and opens the game. You can import the complete `.7z` directly.
 
-**[Download Omni Player](https://github.com/Wakkatobakka/Omni-Player/releases) · [Game files and setup guide](https://github.com/Wakkatobakka/Omni-Player/blob/main/GAME_GUIDE.md#final-fantasy-vii-snowboarding)**
+You can open **⋮ → Game files** during play to manage your imported game data.
 
-Requires **Android 11+ / ARM64**. Original game files are not included.
-
-To use the dedicated standalone Snowboarding Bridge app, follow the instructions below.
-
----
-
-## Quick Start
-
-1. Open the [v0.1.2 Release](https://github.com/Wakkatobakka/FFVII-Snowboarding-Bridge/releases/tag/v0.1.2).
-2. Download and install `FFVII_Snowboarding_Bridge_v0.1.2.apk` on your Android device.
-3. Download and extract `FFVII_Snowboarding_Payload_Builder_v0.1.0.zip` on Windows.
-4. Run `RUN-PAYLOAD-BUILDER-WINDOWS.bat`.
-5. Select your compatible Snowboarding JAR and SP files.
-6. The builder creates `FFVII_Snowboarding_Data_for_Bridge_v0.1.2.zip`.
-7. Transfer the generated ZIP to your Android device.
-8. Open Snowboarding Bridge and tap **IMPORT GAME DATA**.
-9. Select your ZIP. Once verified, tap **HIT THE SLOPES**.
-
-**Note:** Original game data is not included. You'll need compatible Final Fantasy VII Snowboarding game files.
+You supply the original game data.
 
 ## Getting the Game Files
 
@@ -43,16 +26,9 @@ The original **Final Fantasy VII Snowboarding** mobile game can be found through
 
 Inside Keitai World Launcher, locate **Final Fantasy VII Snowboarding** and obtain the compatible game files.
 
-### Required Files
+### Required files
 
-The Payload Builder supports the following pair:
-
-- `game-offline-english.jar`
-- `game-offline-english.sp`
-
-Both files are required. The Payload Builder will verify them and prepare the import ZIP automatically.
-
-All preparation and importing happen locally.
+Keep the English offline game JAR and its matching scratchpad (`.sp`) together in one ZIP or `.7z`. The JAM descriptor may stay with them. Existing verified Payload Builder ZIPs still import.
 
 ## What Works
 
@@ -83,9 +59,19 @@ During menus, the controls switch to **Left / Up / OK / Down / Right** navigatio
 
 ## Compatibility
 
-FFVII Snowboarding Bridge v0.1.2 has been tested on a **Samsung Galaxy S25 Ultra running Android 16**.
+The standalone bridge requires **Android 8.0 or newer**. Earlier builds were tested on a **Samsung Galaxy S25 Ultra running Android 16**.
 
 Compatibility with other Android devices and versions may vary.
+
+## Play with Omni Player
+
+For a streamlined way to play **Final Fantasy VII Snowboarding**, I recommend **Omni Player**.
+
+Omni includes this game's compatibility bridge and can import the complete English offline game archive directly. See the Omni Player game guide for setup.
+
+**[Download Omni Player](https://github.com/Wakkatobakka/Omni-Player/releases) · [Game files and setup guide](https://github.com/Wakkatobakka/Omni-Player/blob/main/GAME_GUIDE.md#final-fantasy-vii-snowboarding)**
+
+Requires **Android 11+ / ARM64**. Original game files are not included.
 
 ## About This Project
 
@@ -94,3 +80,5 @@ FFVII Snowboarding Bridge is an independent compatibility project created to mak
 This project is not affiliated with or endorsed by Square Enix or NTT DOCOMO.
 
 Original game content belongs to its respective rights holders.
+
+See [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) for acknowledgments.
