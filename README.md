@@ -1,10 +1,10 @@
 # FFVII Snowboarding Bridge
 
-![FFVII Snowboarding Bridge](Snowboarding_Bridge.jpg)
+[![Watch the FFVII Snowboarding Bridge video on YouTube](Snowboarding_Bridge.jpg)](https://www.youtube.com/watch?v=Se1uP3ZUs40&list=PLxOYIK1wy96ko_gQ-dKvZSfwf8C46nAXy)
 
 Play the preserved **Final Fantasy VII Snowboarding** mobile game on modern Android with 3D gameplay, music, and touchscreen controls.
 
-**[Download v0.1.7 for Android](https://github.com/Wakkatobakka/FFVII-Snowboarding-Bridge/releases/download/v0.1.7/FFVII_Snowboarding_Bridge_v0.1.7.apk)** · [Release notes](https://github.com/Wakkatobakka/FFVII-Snowboarding-Bridge/releases/tag/v0.1.7)
+**[Download v0.1.7 for Android](https://github.com/Wakkatobakka/FFVII-Snowboarding-Bridge/releases/download/v0.1.7/FFVII_Snowboarding_Bridge_v0.1.7.apk)** · [Watch on YouTube](https://www.youtube.com/watch?v=Se1uP3ZUs40&list=PLxOYIK1wy96ko_gQ-dKvZSfwf8C46nAXy) · [Release notes](https://github.com/Wakkatobakka/FFVII-Snowboarding-Bridge/releases/tag/v0.1.7)
 
 ## Install and play
 
